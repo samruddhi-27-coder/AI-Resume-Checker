@@ -1,0 +1,12 @@
+Name: Samruddhi Bhaskar Mohite
+
+Education:
+Third Year Engineering Student
+
+Skills:
+HTML, CSS, JavaScript
+
+Experience:
+Web Development Intern at Madri NullClass
+
+Built small websites and frontend projects.

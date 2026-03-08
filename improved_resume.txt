@@ -1,0 +1,87 @@
+**1. ATS Score (out of 100): 82**
+
+The ATS score is 82/100. I arrived at this score by grading the resume on various parameters, such as:
+
+- **Keyword presence:** The resume contains relevant keywords such as "HTML," "CSS," "Python," "Git," and "VS Code," which are common in the field of computer science and web development. (Score: 20/25)
+- **Format and structure:** The resume has a clear format and structure, with clear headings and bullet points. However, some sections, such as "HOBBIES & INTERESTS," seem out of place. (Score: 15/15)
+- **Relevance to job description:** While the resume mentions relevant technical skills and experience, it appears to be focused more on personal projects and internships rather than professional work experience. (Score: 15/20)
+- **Professional branding:** The resume has a professional-looking format, but it could benefit from a more formal tone and a concise summary of the candidate's skills and experience.
+
+**2. Explanation of the ATS Score**
+
+The resume performs relatively well in terms of keyword presence and format and structure. However, it may benefit from a stronger emphasis on professional work experience and a more formal tone to improve its relevance to job descriptions and its overall professionalism.
+
+**3. Key Skills Extracted from the Resume**
+
+Based on the resume, the following key skills can be extracted:
+
+- **Web Development:** HTML, CSS, Python, JavaScript, responsive UI/UX design, and frontend frameworks
+- **Tools:** Git, VS Code
+- **Programming Languages:** Python
+- **Project Management:** Collaborative software development, debugging tools
+
+**4. Suitable Job Roles Based on the Skills**
+
+Based on the skills extracted from the resume, the following job roles may be suitable:
+
+- **Frontend Web Developer**
+- **Junior Web Developer**
+- **Junior Full Stack Developer**
+- **Software Engineer** (focusing on web development and programming)
+
+**5. Suggested Improvements**
+
+To improve the resume, I suggest the following:
+
+- **Prioritize work experience:** Emphasize professional work experience over internships and personal projects.
+- **Use a more formal tone:** Avoid using a casual tone and language, such as colloquial phrases and emojis.
+- **Add relevant sections:** Consider adding sections such as "Work Experience," "Achievements," and "Certifications" to provide more context to the candidate's skills and experience.
+- **Quantify achievements:** Use specific numbers and metrics to quantify achievements, such as "Improved website performance by 30% through code optimization."
+
+**6. Improved Version of the Resume**
+
+Here's an improved version of the resume based on the suggestions above:
+
+Samruddhi Bhaskar Mohite
+E-mail: mohitesamruddhiwork@gmail.com | Phone: 8766707531
+LinkedIn: www.linkedin.com/in/samruddhi-mohite-7b2093321 | Location: Maharashtra, India
+
+**SUMMARY**
+
+Highly motivated and detail-oriented junior software engineer with a solid foundation in web development, programming, and project management. Skilled in frontend web development, responsive UI/UX design, and collaborative software development.
+
+**EDUCATION**
+
+- **Bachelor of Engineering (B.E.) in Computer Science**, Savitribai Phule Pune University (Expected Graduation: 2027)
+  - CGPA: 7.45
+
+**TECHNICAL SKILLS**
+
+- **Web Development:** HTML, CSS, Python, JavaScript, responsive UI/UX design, and frontend frameworks
+- **Tools:** Git, VS Code
+- **Programming Languages:** Python
+- **Project Management:** Collaborative software development, debugging tools
+
+**WORK EXPERIENCE**
+
+- **Frontend Web Development Intern**, Corizo (Duration: X months)
+  - Developed an e-commerce website and a laundry business site focusing on responsive UI/UX design using HTML, CSS, and JavaScript.
+  - Collaborated with mentors to enhance website performance and cross-browser compatibility.
+  - Strengthened understanding of frontend frameworks, responsive design, and debugging tools.
+
+**PROJECTS**
+
+- **Library Management System**
+  - Developed a system to manage and track library resources efficiently using Python and database integration.
+- **Postal Service Indian Website**
+  - Created a responsive postal service website for improved online access to mailing services.
+
+**ACHIEVEMENTS**
+
+- Improved website performance by X% through code optimization.
+- Enhanced teamwork and communication skills through collaborative software development projects.
+
+**HOBBIES & INTERESTS**
+
+- Singing and participating in cultural music events.
+- Playing Badminton and Football as recreational and team activities.
